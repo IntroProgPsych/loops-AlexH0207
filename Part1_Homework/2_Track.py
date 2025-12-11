@@ -19,3 +19,11 @@
 #   - Update the maximum whenever you read a number that is larger.
 
 # Write your code here:
+count=int(input("How many numbers? "))
+max_value=0
+number=0
+for i in range(count):
+    number=int(input(f"Number{i+1}:"))
+    if number>max_value:
+        max_value=number
+print(f"The largest number was {max_value}.")

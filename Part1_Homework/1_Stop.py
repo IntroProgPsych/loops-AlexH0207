@@ -22,3 +22,11 @@
 #   - Stop only when total >= target
 
 # Write your code here:
+target=int(input("Target number:"))
+total=0
+number=0
+while total<target:
+    number=int(input("Number:"))
+    total=total+number
+else:
+    print(f"Total reached was {total}")
